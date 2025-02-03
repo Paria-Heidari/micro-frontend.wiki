@@ -66,3 +66,8 @@ Here are some potential issues and how to handle them:
 
 ## Conclusion
 Micro Frontend Architecture is a smart way to build modern web apps. By splitting a big app into smaller pieces, teams can work faster, fix problems more easily, and keep improving without starting from scratch. If you’re ready to take your frontend development to the next level, give micro frontends a try. it’s the future of scalable web apps
+
+
+In the following post, we’ll explore how to build a simple application.
+
+https://paria-heidari.medium.com/implementing-react-micro-frontend-a-step-by-step-guide-021488ec69c9
